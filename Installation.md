@@ -39,7 +39,7 @@ You must obtain the following information from your dedicated trading bot Steam 
 
 | Essential Item | Description | Retrieval |
 | :--- | :--- | :--- |
-| **Steam Account** | A dedicated Steam account for the bot. | [[Create one here](https://store.steampowered.com/join/)](https://store.steampowered.com/join/) (if you don't have one). |
+| **Steam Account** | A dedicated Steam account for the bot. | [[Create one here](https://store.steampowered.com/join/)] (if you don't have one). |
 | **Shared Secret Code** | The private code required to generate 2FA (Steam Guard) codes. | *We will follow a separate guide to retrieve this later.* |
 | **Steam Account API Key** | The key that allows the bot to send and manage trade offers. | **[[Retrieve your API Key here](https://steamcommunity.com/dev/apikey)](https://steamcommunity.com/dev/apikey)**. Make sure you are logged into the Steam account you are getting the API key for. |
 
