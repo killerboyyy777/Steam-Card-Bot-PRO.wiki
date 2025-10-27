@@ -14,5 +14,5 @@ This bot is a robust, automated platform designed to handle Steam trading card e
 
 This wiki guides you through all the essential steps for setting up, configuring, and running your bot smoothly.
 
-👉 **[[Click here to start the Setup Guide](https://github.com/killerboyyy777/Steam-Card-Bot-PRO/wiki/Installation)]
+👉 [[Click here to start the Setup Guide](https://github.com/killerboyyy777/Steam-Card-Bot-PRO/wiki/Installation)]
 
