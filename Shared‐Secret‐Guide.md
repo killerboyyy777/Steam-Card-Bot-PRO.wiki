@@ -52,10 +52,10 @@ Down below are displayed parameters that you should follow while editing the con
 
 ### Customization
 
-Enable or disable features by setting `true` or `false` in `config.js`:
+Enable or disable features by setting `TRUE` or `FALSE` in `config.js`:
 
 | Value | Meaning |
 | :--- | :--- |
-| `true` | Enabled |
-| `false` | Disabled |
+| `TRUE` | Enabled |
+| `FALSE` | Disabled |
 
