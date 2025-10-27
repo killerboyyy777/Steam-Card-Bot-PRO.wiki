@@ -30,7 +30,7 @@ The bot runs on the Node.js runtime environment.
 
 You will need a text editor to configure the bot files.
 
-  * **Recommended:** [[Sublime Text](https://www.sublimetext.com/3)](https://www.sublimetext.com/3) (for Windows / Mac / Linux)
+  * **Recommended:** [[Sublime Text](https://www.sublimetext.com/3)] (for Windows / Mac / Linux)
   * Alternatives: VS Code, Atom, Notepad++
 
 ### 3\. Essentials (What You Need to Run the App)
@@ -41,7 +41,7 @@ You must obtain the following information from your dedicated trading bot Steam 
 | :--- | :--- | :--- |
 | **Steam Account** | A dedicated Steam account for the bot. | [[Create one here](https://store.steampowered.com/join/)] (if you don't have one). |
 | **Shared Secret Code** | The private code required to generate 2FA (Steam Guard) codes. | *We will follow a separate guide to retrieve this later.* |
-| **Steam Account API Key** | The key that allows the bot to send and manage trade offers. | **[[Retrieve your API Key here](https://steamcommunity.com/dev/apikey)](https://steamcommunity.com/dev/apikey)**. Make sure you are logged into the Steam account you are getting the API key for. |
+| **Steam Account API Key** | The key that allows the bot to send and manage trade offers. | **[[Retrieve your API Key here](https://steamcommunity.com/dev/apikey)]**. Make sure you are logged into the Steam account you are getting the API key for. |
 
 -----
 
